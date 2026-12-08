@@ -57,6 +57,7 @@ For latest list, please check the excel file: [FinTech-Firms.xlsx](./FinTech-Fir
 ## Tools & Utils
 
 - [hevodata: Modern Data Integration Platform for Analytics](https://hevodata.com/)
+- [IMBA Wallet Agent API & MCP: Crypto-funded virtual Visa/Mastercard cards, 150+ country travel eSIMs, and MIT Ed25519 Agent MCP](https://github.com/IMBAwallet/agent-mcp)
 
 
 
